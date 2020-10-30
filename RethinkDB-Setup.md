@@ -25,7 +25,7 @@ You can use `ssh -L <local_port>:localhost:<driver_port> <ip_of_rethinkdb_server
 ssh -L 28015:localhost:28015 <user@foo.bar>
 ```
 
-In the Burp extension we'd now connection to `localhost` on port `28015`, and specify any project name we want.
+In the Burp extension we'd now connect to `localhost` on port `28015`.
 
 
 #### RethinkDB Security
