@@ -8,8 +8,14 @@ The easiest way to setup RethinkDB is using Docker, just use the following comma
 docker run -p 127.0.0.1:28015:28015 --name rethinkdb -v "$PWD:/data" -d rethinkdb
 ```
 
-This will start RethinkDB in a Docker container and bind the database to `localhost:28015` to access this port remotely use an SSH tunnel.
+This will start RethinkDB in a Docker container and bind the database to `localhost:28015` to access this port remotely use an SSH tunnel (see below).
 
+You can now start/stop the database using the following commands:
+
+```
+docker stop rethinkdb
+docker start rethinkdb
+```
 
 #### SSH Tunnel
 
