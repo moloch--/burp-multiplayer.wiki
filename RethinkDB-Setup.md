@@ -1,4 +1,4 @@
-See [RethinkDB's install page](https://rethinkdb.com/docs/install/) for platform specific setup instructions.
+To get going you'll need to setup a RethinkDB database for all of the players to connect to. See [RethinkDB's install page](https://rethinkdb.com/docs/install/) for platform specific setup instructions, or you can use my recommended setup with Docker and SSH tunnels as detailed below.
 
 #### Docker
 
