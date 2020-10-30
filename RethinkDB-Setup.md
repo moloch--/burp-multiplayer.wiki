@@ -1,4 +1,4 @@
-See [RethinkDB](https://rethinkdb.com/docs/install/)'s install page for platform specific setup instructions.
+See [RethinkDB's install page](https://rethinkdb.com/docs/install/) for platform specific setup instructions.
 
 #### Docker
 
