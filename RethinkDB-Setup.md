@@ -1,5 +1,7 @@
 To get going you'll need to setup a RethinkDB database for all of the players to connect to. See [RethinkDB's install page](https://rethinkdb.com/docs/install/) for platform specific setup instructions, or you can use my recommended setup with Docker and SSH tunnels as detailed below.
 
+__Note:__ The extension relies on a lot of interaction with the RethinkDB database, for the best experience ensure you have a fast connection to the database, and that it has sufficient CPU/memory. Large requests/responses may cause the GUI to become sluggish over slow connections (everything is currently loaded eagerly), consider filtering some of these larger requests in the Options panel.
+
 #### Docker
 
 The easiest way to setup RethinkDB is using Docker, just use the following command:
